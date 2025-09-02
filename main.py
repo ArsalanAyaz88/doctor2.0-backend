@@ -656,7 +656,7 @@ async def transcribe_speech(
 ):
     try:
         audio_data = await file.read()
-        transcription = stt.transcribe_audio(audio_data)
+        transcription = await stt.transcribe_audio(audio_data)
         return {"transcription": transcription}
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
