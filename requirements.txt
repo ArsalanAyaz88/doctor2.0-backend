@@ -1,0 +1,50 @@
+# FastAPI and web framework
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Database
+sqlalchemy
+alembic
+
+# Authentication and Security
+python-jose[cryptography]
+passlib[bcrypt]
+
+# AI and ML
+openai
+groq
+pillow
+
+# Speech Processing
+openai-whisper
+gtts
+pydub
+
+# PDF Generation
+reportlab
+qrcode[pil]
+
+# Email
+aiosmtplib
+
+# Image Processing
+opencv-python
+
+# Environment and Configuration
+python-dotenv
+pydantic
+
+# HTTP Client
+httpx
+requests
+
+# Utilities
+python-dateutil
+typing-extensions
+
+# Development (optional)
+pytest
+pytest-asyncio
+black
+isort
